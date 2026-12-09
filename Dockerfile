@@ -6,7 +6,7 @@
 # The Minecraft-Overviewer render will be output at
 #     /home/minecraft/render
 
-FROM python:3.14-slim-trixie
+FROM python:3.15-slim-trixie
 
 # -------------------- #
 # BUILD-TIME ARGUMENTS #
